@@ -22,7 +22,7 @@ import com.work.Service.ProductService;
 import com.work.Service.UserService;
 
 @Controller
-public class AdminController  {
+public class AdminController {
 	
 	 @Autowired
 	 UserService service;
